@@ -1,0 +1,11 @@
+node_modules
+dist
+.env*
+*.log
+*.ehpk
+*.png
+*.jpg
+*.mp4
+.vscode
+.idea
+.DS_Store

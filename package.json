@@ -1,0 +1,21 @@
+{
+  "name": "heads-up-alerts",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/server.ts",
+    "chat-id": "node server/chat-id.ts",
+    "sim": "evenhub-simulator http://127.0.0.1:5173",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "@evenrealities/evenhub-simulator": "^0.9.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "^0.0.16"
+  }
+}
